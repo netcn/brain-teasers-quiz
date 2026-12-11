@@ -39,6 +39,9 @@
   --ui-shadow:0 1px 2px rgba(0,0,0,.22);
   --ui-shadow-up:0 8px 22px rgba(0,0,0,.34);
 }
+/* ask 站 ink3 微调：保留 ask 现值（批次 1 零视觉变化；data-nc-site 由 shell.js 在 head 阶段设置） */
+:root[data-nc-site="ask"]{--ui-ink3:#5f6775}
+:root[data-nc-site="ask"][data-theme="dark"],:root[data-nc-site="ask"].dark{--ui-ink3:#8b95a8}
 
 html{font-family:var(--ui-font);-webkit-font-smoothing:antialiased}
 /* 四站统一预留滚动条槽：页面长短不同、切站时都不左右跳动 */
